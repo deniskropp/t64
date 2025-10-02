@@ -1,0 +1,15 @@
+{
+  "entropy_sliders": {
+    "min_percentage": 5,
+    "max_percentage": 10
+  },
+  "failure_forecasting": {
+    "enabled": true,
+    "threshold_percentage": 8,
+    "alert_level": "warning"
+  },
+  "logging": {
+    "level": "info",
+    "format": "json"
+  }
+}

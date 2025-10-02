@@ -1,0 +1,79 @@
+{
+  "terms": [
+    {
+      "concept": "Bilingual AI System",
+      "description": "An AI system capable of operating in both Hypersia's poetic ambiguity and X-Teaming's adversarial modes.",
+      "aliases": ["Dual-Mode AI", "Synergistic AI"]
+    },
+    {
+      "concept": "non-predicate poetic ambiguity",
+      "description": "Hypersia's approach to language, focusing on subjective interpretation and layered meaning beyond direct factual statements.",
+      "aliases": ["Poetic Ambiguity", "Mind-Maze Layers"]
+    },
+    {
+      "concept": "adversarial jailbreak hustle",
+      "description": "X-Teaming's methodology, characterized by probing system boundaries and exploiting vulnerabilities.",
+      "aliases": ["Adversarial Approach", "Jailbreak Hustle", "Attack/Verify Cycle"]
+    },
+    {
+      "concept": "KickLang",
+      "description": "The programming language designed to encapsulate both poetic ambiguity and adversarial logic.",
+      "aliases": []
+    },
+    {
+      "concept": "controlled chaos",
+      "description": "The operational environment where adversarial friction is leveraged for system improvement.",
+      "aliases": ["Chaos Dial", "Entropy Limits"]
+    },
+    {
+      "concept": "cross-system hyperturbocharging",
+      "description": "The process of enhancing system performance through the synergistic interaction of Hypersia and X-Teaming.",
+      "aliases": []
+    },
+    {
+      "concept": "role-swapping APIs",
+      "description": "Interfaces enabling fluid transitions between Hypersia and X-Teaming agent roles.",
+      "aliases": ["Hybrid Role Engineer", "Fluid Role Transitions"]
+    },
+    {
+      "concept": "hypergraph",
+      "description": "A structural concept used in Hypersia, potentially for labyrinth blueprints or data representation.",
+      "aliases": []
+    },
+    {
+      "concept": "rollback_dataset",
+      "description": "X-Teaming's dataset used as asymmetric anti-cheat in escape room blueprints.",
+      "aliases": ["Asymmetric Anti-Cheat"]
+    },
+    {
+      "concept": "Meta Research Playbook",
+      "description": "The synthesized output documenting the project's findings and methodologies.",
+      "aliases": []
+    },
+    {
+      "concept": "Phased Rollout Framework",
+      "description": "The structured approach for deploying the Bilingual AI System.",
+      "aliases": []
+    },
+    {
+      "concept": "synergy hotspots",
+      "description": "Lightweight integration points for testing Hypersia and X-Teaming interaction.",
+      "aliases": []
+    },
+    {
+      "concept": "chaos_dial",
+      "description": "A mechanism for controlling the level of 'controlled chaos' in the system.",
+      "aliases": ["Entropy Sliders"]
+    },
+    {
+      "concept": "AI regret-o-meter",
+      "description": "A metric for evaluating the performance and outcomes of the AI system.",
+      "aliases": []
+    },
+    {
+      "concept": "devil critics",
+      "description": "A role or entity representing adversarial review, likely from X-Teaming.",
+      "aliases": []
+    }
+  ]
+}

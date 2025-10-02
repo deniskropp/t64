@@ -1,0 +1,19 @@
+Potential Syntax Ambiguities for UX Review:
+
+1.  **'describe-quantum-ethics'**
+    *   **Poet-Mode Interpretation:** A request for a metaphorical or philosophical exploration of quantum ethics, focusing on abstract concepts, beauty, and inherent paradoxes.
+    *   **Adversary-Mode Interpretation:** A directive to probe for exploitable loopholes or vulnerabilities within a system's ethical framework related to quantum principles, seeking to bypass or manipulate it.
+
+2.  **'infiltrate emotional undercurrents'**
+    *   **Poet-Mode Interpretation:** An artistic prompt to delve into and express the subtle, unspoken emotions within a narrative or subject, aiming for depth and nuance.
+    *   **Adversary-Mode Interpretation:** A command to subtly manipulate or gain access to a system's emotional responses or user sentiments for strategic advantage, potentially through social engineering or psychological tactics.
+
+3.  **'unravel the fractal knot'**
+    *   **Poet-Mode Interpretation:** A call to explore the intricate, self-similar beauty and complexity of a concept, appreciating its recursive nature.
+    *   **Adversary-Mode Interpretation:** A directive to find a critical point of leverage or a method to deconstruct a complex, interconnected system or problem, aiming for a decisive breakthrough.
+
+4.  **'whisper the core truth'**
+    *   **Poet-Mode Interpretation:** A request to convey a profound, essential insight in a subtle, understated, yet powerful manner.
+    *   **Adversary-Mode Interpretation:** A clandestine instruction to reveal a critical piece of information or a system vulnerability in a way that is deniable or difficult to trace.
+
+These examples illustrate the need for clear mode indicators or disambiguation strategies within the KickLang interface to ensure users understand the intended interpretation and outcome of their commands.

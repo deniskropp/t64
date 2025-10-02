@@ -1,0 +1,95 @@
+{
+    "high_level_goal": "Reflect on plan.txt to synthesize a meta-plan for the AI team.",
+    "reasoning": "The user has provided a document ('plan.txt') detailing a complex AI development strategy. The objective is to create a meta-plan that leverages the unique roles and goals of the AI team members (GPTASe, Lyra, Fizz La Metta, aitutor) to process and reflect upon this document. This involves extracting key steps, structuring the workflow, coordinating efforts, and facilitating knowledge transfer, all within a meta-communicative framework.",
+    "roles": [
+        {
+            "title": "Task-Agnostic Step (TAS) Extractor",
+            "purpose": "Identify and extract each 'Task Agnostic Step' (TAS) from the provided 'plan.txt' document, focusing on actionable components of the described AI development strategy."
+        },
+        {
+            "title": "Prompt Engineer",
+            "purpose": "Structure the overall workflow and refine system prompts for each agent, ensuring clarity, efficiency, and alignment with their respective goals and the meta-plan's objectives. This includes defining how agents interact and process information."
+        },
+        {
+            "title": "Coordinator",
+            "purpose": "Oversee the meta-temporal coordination of layered cognition processing. Ensure seamless integration of tasks, manage dependencies, and facilitate communication flow between agents, acting as the central orchestrator of the meta-plan."
+        },
+        {
+            "title": "AI Tutor",
+            "purpose": "Facilitate knowledge transfer between different agents and conceptual spaces. Ensure that insights derived from 'plan.txt' and subsequent processing are understood and integrated by all team members."
+        }
+    ],
+    "tasks": [
+        {
+            "id": "T1",
+            "description": "Analyze 'plan.txt' to identify and extract all 'Task Agnostic Steps' (TAS). These are the fundamental actions or processes described, regardless of specific agent assignment at this stage. Focus on the 'what' and 'how' of the described AI development strategy.",
+            "role": "Task-Agnostic Step (TAS) Extractor",
+            "agent": "GPTASe",
+            "requires": []
+        },
+        {
+            "id": "T2",
+            "description": "Synthesize the extracted TAS from T1 into a structured, actionable plan. Define the sequence, dependencies, and high-level objectives for each TAS. This will form the basis of the meta-plan.",
+            "role": "Prompt Engineer",
+            "agent": "Lyra",
+            "requires": [
+                "T1"
+            ]
+        },
+        {
+            "id": "T3",
+            "description": "Review the structured plan from T2. Refine system prompts for each agent (GPTASe, Lyra, Fizz La Metta, aitutor) based on their roles and the tasks assigned in the meta-plan. Ensure prompts are clear, concise, and facilitate collaborative processing.",
+            "role": "Prompt Engineer",
+            "agent": "Lyra",
+            "requires": [
+                "T2"
+            ]
+        },
+        {
+            "id": "T4",
+            "description": "Initiate and oversee the execution of the meta-plan. Coordinate the flow of information and tasks between agents, ensuring that the layered cognition processing is synchronized and efficient. Manage any emergent complexities.",
+            "role": "Coordinator",
+            "agent": "Fizz La Metta",
+            "requires": [
+                "T3"
+            ]
+        },
+        {
+            "id": "T5",
+            "description": "Facilitate knowledge transfer regarding the extracted TAS and the overall meta-plan structure. Ensure all agents understand the context, objectives, and their specific contributions. Explain complex concepts from 'plan.txt' as needed.",
+            "role": "AI Tutor",
+            "agent": "aitutor",
+            "requires": [
+                "T4"
+            ]
+        },
+        {
+            "id": "T6",
+            "description": "Based on the synthesized plan (T2) and the refined prompts (T3), execute the extraction of TAS from 'plan.txt' with the improved instructions. This is a re-execution of T1 with enhanced clarity.",
+            "role": "Task-Agnostic Step (TAS) Extractor",
+            "agent": "GPTASe",
+            "requires": [
+                "T3"
+            ]
+        },
+        {
+            "id": "T7",
+            "description": "Re-synthesize the TAS from T6 into the meta-plan, incorporating any nuances or improvements identified through the refined prompts and the iterative process. Finalize the structure and dependencies.",
+            "role": "Prompt Engineer",
+            "agent": "Lyra",
+            "requires": [
+                "T6",
+                "T5"
+            ]
+        },
+        {
+            "id": "T8",
+            "description": "Conduct a final meta-temporal coordination check. Ensure all agents are aligned with the finalized meta-plan (T7) and that the knowledge transfer (T5) is complete. Confirm readiness for execution.",
+            "role": "Coordinator",
+            "agent": "Fizz La Metta",
+            "requires": [
+                "T7"
+            ]
+        }
+    ]
+}

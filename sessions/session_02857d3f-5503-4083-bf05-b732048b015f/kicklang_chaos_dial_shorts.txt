@@ -1,0 +1,22 @@
+## YouTube Shorts Script: KickLang's Chaos Dial!
+
+**(0-3 seconds)**
+**Visual:** Energetic, fast-paced intro with glitchy text effects. Title card: "KickLang: Controlled Chaos!"
+**Audio:** Upbeat, slightly chaotic electronic music starts.
+
+**(3-7 seconds)**
+**Visual:** Split screen. Left side: A serene, abstract visual representing Hypersia's poetic ambiguity (e.g., swirling colors, gentle gradients). Right side: A sharp, angular visual representing X-Teaming's adversarial hustle (e.g., red lines, rapid geometric shifts).
+**Voiceover (Fast-paced, enthusiastic):** Ever wondered how AI can be creative AND tough? Meet KickLang!
+
+**(7-12 seconds)**
+**Visual:** Focus shifts to a console interface. A prominent dial labeled "Chaos Dial" is shown. Numbers fluctuate from 5% to 10%. Text overlays: "Hypersia (Poetic Ambiguity)" and "X-Teaming (Adversarial Logic)".
+**Voiceover:** We're stress-testing KickLang poetry with a "Chaos Dial"! Think of it as tuning the *intensity* of creative friction.
+
+**(12-17 seconds)**
+**Visual:** The Chaos Dial is turned up. The Hypersia side becomes more complex and abstract. The X-Teaming side shows aggressive, probing actions. Suddenly, red warning symbols flash briefly, then a green shield appears.
+**Voiceover:** But we've got *guardrails*! Programmatic limits keep it from going haywire. We log extreme events as "reverse benchmarks" – learning from the edge!
+
+**(17-20 seconds)**
+**Visual:** Text animation: "Poet's Paradox + Devil's Pudding = Bilingual AI". Final shot: KickLang logo with the tagline "Where Chaos Breeds Creativity."
+**Audio:** Music swells and ends with a sharp, satisfying sound effect.
+**Voiceover:** Turn chaos into creativity. That's KickLang!
